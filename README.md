@@ -22,6 +22,7 @@ I build modern, responsive, and user-friendly web applications.
 
 ---
 
+
 ## 👨‍💻 About Me
 
 - 🔭 Building full-stack web applications with modern JavaScript technologies.
@@ -39,6 +40,11 @@ I build modern, responsive, and user-friendly web applications.
 </p>
 
 ---
+## 🧰 Favourite Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,figma,postman,git,github,vercel,netlify,npm&perline=8" alt="Favourite development tools" />
+</p>
 
 ## 🌟 Featured Project
 
@@ -65,15 +71,13 @@ A responsive, API-ready e-commerce storefront built with **Next.js, React, and T
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=raseljs&show_icons=true&hide_border=true&theme=tokyonight" height="170" alt="Rasel's GitHub statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=raseljs&theme=tokyonight" height="170" alt="Rasel's GitHub statistics" />
   <img src="https://streak-stats.demolab.com?user=raseljs&theme=tokyonight&hide_border=true" height="170" alt="Rasel's GitHub contribution streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raseljs&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=raseljs&theme=tokyonight" height="170" alt="Most used languages" />
 </p>
-
----
 
 ## 🤝 Connect With Me
 
