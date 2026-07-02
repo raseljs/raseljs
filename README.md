@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Rasel Ahmed 👋
+# Hi, I'm Rasel Ahmed 
 
 ### Full Stack Developer | Next.js • React • TypeScript • Node.js • MongoDB
 
@@ -33,7 +33,7 @@ I build modern, responsive, and user-friendly web applications.
 
 ---
 
-## 🚀 Tech Stack
+##  Tech Stack
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,tailwind,bootstrap,git,github,vscode" alt="Technology stack" />
@@ -75,9 +75,7 @@ A responsive, API-ready e-commerce storefront built with **Next.js, React, and T
   <img src="https://streak-stats.demolab.com?user=raseljs&theme=tokyonight&hide_border=true" height="170" alt="Rasel's GitHub contribution streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=raseljs&theme=tokyonight" height="170" alt="Most used languages" />
-</p>
+ 
 
 ## 🤝 Connect With Me
 
